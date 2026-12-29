@@ -1,0 +1,123 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: #111;
+    font-family: "Segoe UI", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.6;
+}
+
+.page {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 56px 40px 72px;
+}
+
+h1 {
+    margin: 0 0 40px;
+    font-size: 1.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(280px, 1fr) minmax(320px, 1.15fr);
+    gap: 40px;
+    align-items: start;
+}
+
+.panel {
+    border: 1px solid #111;
+    padding: 36px 32px 32px;
+}
+
+h2 {
+    margin: 0 0 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+label {
+    font-size: 0.875rem;
+}
+
+input,
+select,
+button {
+    font: inherit;
+    color: inherit;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 16px 18px;
+    border: 1px solid #111;
+    border-radius: 0;
+    background: #fff;
+}
+
+input:focus,
+select:focus,
+button:focus-visible {
+    outline: 2px solid #111;
+    outline-offset: 2px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 18px 24px;
+    border: 1px solid #111;
+    background: #111;
+    color: #fff;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #fff;
+    color: #111;
+}
+
+.entries {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.entries li {
+    padding: 18px 4px;
+    border-bottom: 1px solid #111;
+}
+
+.total {
+    margin: 32px 0 0;
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+@media (max-width: 800px) {
+    .page {
+        padding: 32px 20px 48px;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+}
